@@ -1,0 +1,48 @@
+# Phase 1
+CT loading							- done
+Axial/coronal/sagittal/3D View		- done
+Window/Level						- done on mouse, left mouse and drag, TODO: implement different presets
+Scroll, zoom, pan					- done (keyboard implementation for scroll, mouse scroll a bit slow) 
+Cross Hair							- done
+HU readout							- done
+
+# Phase 2
+RTSTRUCT import
+Contour display
+RTPLAN import
+Beam List
+RTDOSE import
+Dose wash
+Basic plan summary
+
+# Phase 3
+Add simple static beam
+Set gantry/collimator/couch
+Set Jaws
+Set Isocenter
+Display beam in 3D
+Display beam projection on CT
+
+# Phase 4
+Water dose first
+CT TERMA
+Density correction
+Kernel convolution / CCC
+Multiple beams
+Dose grid export
+
+# Phase 5
+Compare against imported RTDOSE
+Dose difference map
+Gamma analysis
+DVH comparison
+Plan QA report
+
+# Phase 6
+MLC support
+VMAT/Control points
+Bolus
+Couch model
+DRR/BEV
+Dose Constraints
+Plan optimization, optional and much later
